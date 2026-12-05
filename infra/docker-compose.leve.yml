@@ -1,0 +1,10 @@
+name: ams-d4-lab02-leve
+
+services:
+  app:
+    build:
+      context: ..
+    command: ["python", "-m", "ams.demo_banco"]
+    environment:
+      BANCO_URL: ${BANCO_URL}
+    restart: "no"

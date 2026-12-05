@@ -38,3 +38,6 @@ ruff==0.16.4
 
 # Notebooks locais (quem preferir pode usar o Google Colab)
 jupyterlab==4.6.3
+
+# PostgreSQL para o laboratório D4.
+psycopg[binary]==3.2.13
