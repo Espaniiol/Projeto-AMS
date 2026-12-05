@@ -1,0 +1,18 @@
+Verificação do Laboratório 01 — o meu projeto em container
+projeto: /Users/guilhermeschlickmann/Desktop/Projeto-AMS
+aviso de tempo: a construção pode levar minutos na primeira vez (dezenas de segundos com a imagem base já presente).
+--------------------------------------------------------------
+
+[1/4] construindo a imagem (pode levar minutos; não interrompa)…
+  ✅ a imagem constrói sem erro — 6 s (anote: este é um dos dois tempos da folha)
+
+[2/4] executando o container…
+  ✅ o container executa a função e imprime: resultado: risco de falha = alto
+
+[3/4] conferindo que o arquivo de variáveis não viajou na imagem…
+  ✅ o .env não está dentro da imagem
+
+[4/4] rodando o teste do pacote (na sua máquina)…
+  ✅ o teste do pacote passa — 83 passed, 1 warning in 3.65s
+--------------------------------------------------------------
+✅ critério do slide 32 cumprido — cole esta saída na entrega
