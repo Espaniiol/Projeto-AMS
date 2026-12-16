@@ -7,3 +7,12 @@
 **/.env
 **/.env.*
 **/.venv/
+
+# Fixtures offline usadas pela API AMS
+!data/
+!data/fixtures/
+!data/fixtures/**
+!scripts/
+!scripts/**
+!data/ao01/
+!data/ao01/**

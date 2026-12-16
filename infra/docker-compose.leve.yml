@@ -1,10 +1,25 @@
-name: ams-d4-lab02-leve
+# Perfil leve: só a API fica em container; banco e armazenamento são gerenciados.
+name: ams-ao01-leve
 
 services:
   app:
     build:
       context: ..
-    command: ["python", "-m", "ams.demo_banco"]
+      dockerfile: Dockerfile
     environment:
-      BANCO_URL: ${BANCO_URL}
-    restart: "no"
+      BANCO_URL: ${BANCO_URL:?preencha BANCO_URL em infra/.env}
+      OBJETOS_URL: ${OBJETOS_URL:?preencha OBJETOS_URL em infra/.env}
+      OBJETOS_ACCESS_KEY: ${OBJETOS_ACCESS_KEY:?preencha OBJETOS_ACCESS_KEY em infra/.env}
+      OBJETOS_SECRET_KEY: ${OBJETOS_SECRET_KEY:?preencha OBJETOS_SECRET_KEY em infra/.env}
+      OBJETOS_BUCKET: ${OBJETOS_BUCKET:-ams}
+      OBJETOS_REGION: ${OBJETOS_REGION:-us-east-1}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      AMS_MODO_OFFLINE: ${AMS_MODO_OFFLINE:-1}
+    ports:
+      - "${API_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/saude', timeout=3)"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 10s

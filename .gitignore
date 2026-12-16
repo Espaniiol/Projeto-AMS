@@ -34,3 +34,6 @@ dist/
 Thumbs.db
 .DS_Store
 desktop.ini
+
+# Pacote de referência da AO01 (material de aula, não é parte da entrega)
+docs/d04/AO01/

@@ -7,5 +7,9 @@ FROM python:3.12-slim
 WORKDIR /app
 COPY --from=construcao /instalado /usr/local
 COPY src/ src/
+COPY scripts/ scripts/
+COPY data/fixtures/ data/fixtures/
+COPY data/ao01/ data/ao01/
 ENV PYTHONPATH=/app/src
-CMD ["python", "-m", "ams.exemplo"]
+EXPOSE 8000
+CMD ["uvicorn", "ams.api:app", "--host", "0.0.0.0", "--port", "8000"]
