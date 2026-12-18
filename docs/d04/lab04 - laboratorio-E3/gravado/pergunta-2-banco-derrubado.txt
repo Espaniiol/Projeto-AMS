@@ -1,0 +1,24 @@
+Verificação do Laboratório 04 — a minha linha de base como serviço
+arquivo: infra\docker-compose.completo.yml
+aviso de tempo: construir e esperar o banco leva de dezenas de segundos a minutos. Não interrompa.
+--------------------------------------------------------------
+
+[1/5] subindo o conjunto (build + espera de saúde; pode demorar)…
+  ✅ a rota de saúde responde com pronto verdadeiro (porta 8000)
+
+[2/5] consultando a rota de decisão com um caso do domínio…
+  ✅ decisão: 'atender agora' — fonte: 'baseline (regra por prioridade)'
+
+[3/5] conferindo a documentação automática…
+  ✅ /docs responde e mostra os dois modelos: Caso, Decisao, HTTPValidationError, ValidationError
+
+[4/5] derrubando o banco (docker compose stop banco) e medindo…
+
+  ⏱  0 segundos entre o banco cair e a rota admitir que caiu — ESTE é o número da segunda pergunta da folha
+  ✅ a rota acusa 'falhou' no banco e só nele; pronto=False
+
+[5/5] subindo o banco de volta (docker compose start banco)…
+  … aguardando a rota de saúde (o banco pode estar aceitando as primeiras conexões)…
+  ✅ o estado voltou ao normal — pronto verdadeiro de novo
+--------------------------------------------------------------
+✅ critério do slide 9 cumprido — inclusive a metade que vale — cole esta saída na entrega

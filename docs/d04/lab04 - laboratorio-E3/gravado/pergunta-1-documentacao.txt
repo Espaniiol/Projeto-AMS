@@ -1,0 +1,2 @@
+$ curl -s http://localhost:8000/openapi.json | python -c "import json,sys; d=json.load(sys.stdin); print(json.dumps(sorted(d[\"components\"][\"schemas\"]), ensure_ascii=False))"
+['Caso', 'Decisao', 'HTTPValidationError', 'ValidationError']

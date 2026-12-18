@@ -7,6 +7,7 @@ FROM python:3.12-slim
 WORKDIR /app
 COPY --from=construcao /instalado /usr/local
 COPY src/ src/
+COPY api/ api/
 COPY scripts/ scripts/
 COPY data/fixtures/ data/fixtures/
 COPY data/ao01/ data/ao01/

@@ -16,3 +16,7 @@
 !scripts/**
 !data/ao01/
 !data/ao01/**
+
+# API do Laboratório 04
+!api/
+!api/**

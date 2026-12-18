@@ -1,0 +1,11 @@
+enviando entrada de 4,940,000 caracteres (~5 MB) para POST /decidir
+---
+HTTP 200 em 0.1 s — a rota ACEITOU o livro inteiro:
+{"decisao":"agendar na janela da semana","fonte":"baseline (regra por prioridade)"}
+---
+5 MB atravessaram a validação sem um aviso: num serviço publicado, este é
+um caminho aberto para derrubar o serviço (slide 8). A SOLUÇÃO comentada
+traz o teto; contra ela, a mesma entrada devolve HTTP 422 (gravado ao fim
+deste arquivo).
+---
+contra a solução (com teto): HTTP 422 — String should have at most 10000 characters
