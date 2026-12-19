@@ -1,0 +1,24 @@
+# origem: gravado | medido em: 2026-12-18T20:01:22-03:00
+# protocolo: unidade=tokens | latencia inclui: só a chamada | percentis=interpolado | premissa=1 chamada por vez
+pergunta,origem,modelo,latencia_ms,tamanho_resposta,momento
+P01,gravado,gemini-3.5-flash-lite,1016,145,2026-12-18T20:01:22-03:00
+P02,gravado,gemini-3.5-flash-lite,875,105,2026-12-18T20:01:22-03:00
+P03,gravado,gemini-3.5-flash-lite,1046,229,2026-12-18T20:01:22-03:00
+P04,gravado,gemini-3.5-flash-lite,29765,211,2026-12-18T20:01:22-03:00
+P05,gravado,gemini-3.5-flash-lite,890,95,2026-12-18T20:01:22-03:00
+P06,gravado,gemini-3.5-flash-lite,2186,222,2026-12-18T20:01:22-03:00
+P07,gravado,gemini-3.5-flash-lite,718,125,2026-12-18T20:01:22-03:00
+P08,gravado,gemini-3.5-flash-lite,2000,108,2026-12-18T20:01:22-03:00
+P09,gravado,gemini-3.5-flash-lite,11875,325,2026-12-18T20:01:22-03:00
+P10,gravado,gemini-3.5-flash-lite,1000,194,2026-12-18T20:01:22-03:00
+P11,gravado,gemini-3.5-flash-lite,25438,143,2026-12-18T20:01:22-03:00
+P12,gravado,gemini-3.5-flash-lite,4515,331,2026-12-18T20:01:22-03:00
+P13,gravado,gemini-3.5-flash-lite,859,47,2026-12-18T20:01:22-03:00
+P14,gravado,gemini-3.5-flash-lite,875,97,2026-12-18T20:01:22-03:00
+P15,gravado,gemini-3.5-flash-lite,1047,199,2026-12-18T20:01:22-03:00
+P16,gravado,gemini-3.5-flash-lite,875,158,2026-12-18T20:01:22-03:00
+P17,gravado,gemini-3.5-flash-lite,984,170,2026-12-18T20:01:22-03:00
+P18,gravado,gemini-3.5-flash-lite,1030,266,2026-12-18T20:01:22-03:00
+P19,gravado,gemini-3.5-flash-lite,891,105,2026-12-18T20:01:22-03:00
+P20,gravado,gemini-3.5-flash-lite,1108,223,2026-12-18T20:01:22-03:00
+# p50=1023.0 ms | p95=25654.3 ms | definicao=interpolado

@@ -1,0 +1,10 @@
+Uma chamada de conferência — origem local
+camada de modelo: /Users/guilhermeschlickmann/Desktop/Projeto-AMS/docs/d04/Demonstracao 01/src
+--------------------------------------------------------------
+  pergunta : Classifique a queixa a seguir como elogio, reclamação ou dúvida, respondendo em uma ou duas frases: «Troquei a embreagem semana passada e o pedal continua duro.»
+  origem   : local
+  modelo   : qwen2.5:3b-instruct-q4_K_M
+  latência : 31715 ms
+  resposta : Esta queixa é categorizada como reclamação, pois o cliente está relutando sobre um problema técnico após a troca da embreagem.
+--------------------------------------------------------------
+✅ o caminho até o modelo funciona — agora meça as vinte perguntas

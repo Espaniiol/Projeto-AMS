@@ -1,0 +1,45 @@
+name: ams-d4-lab05
+
+services:
+  modelo:
+    image: ollama/ollama:0.33.2
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - modelos:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  banco:
+    image: pgvector/pgvector:0.8.6-pg16
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: projeto
+    volumes:
+      - dados_banco:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "projeto"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  api:
+    build:
+      context: ..
+    command: ["uvicorn", "api.principal:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      MODELO_URL: http://modelo:11434/v1
+      MODELO_NOME: qwen2.5:3b-instruct-q4_K_M
+      BANCO_URL: postgresql://postgres:${POSTGRES_PASSWORD}@banco:5432/projeto
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    depends_on:
+      banco:
+        condition: service_healthy
+      modelo:
+        condition: service_healthy
+
+volumes:
+  dados_banco:
+  modelos:

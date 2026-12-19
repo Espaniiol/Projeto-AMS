@@ -1,0 +1,25 @@
+# maquina: Windows 10 Pro (build 19045), Intel Core i7-12700KF, 64 GB de RAM, Docker Engine 29.7.2 | modelo local servido pelo container ollama/ollama:0.33.2 do conjunto do laboratorio 05
+# origem: local | medido em: 2026-09-03T09:50:18-03:00
+# protocolo: unidade=tokens | latencia inclui: so a chamada, validacao da entrada | percentis=interpolado | premissa=1 chamada por vez
+pergunta,origem,modelo,latencia_ms,tamanho_resposta,momento
+P01,local,qwen2.5:3b-instruct-q4_K_M,5110,154,2026-09-03T09:47:54-03:00
+P02,local,qwen2.5:3b-instruct-q4_K_M,4936,149,2026-09-03T09:48:00-03:00
+P03,local,qwen2.5:3b-instruct-q4_K_M,7077,273,2026-09-03T09:48:04-03:00
+P04,local,qwen2.5:3b-instruct-q4_K_M,7922,324,2026-09-03T09:48:12-03:00
+P05,local,qwen2.5:3b-instruct-q4_K_M,11421,391,2026-09-03T09:48:19-03:00
+P06,local,qwen2.5:3b-instruct-q4_K_M,9156,375,2026-09-03T09:48:31-03:00
+P07,local,qwen2.5:3b-instruct-q4_K_M,4640,123,2026-09-03T09:48:40-03:00
+P08,local,qwen2.5:3b-instruct-q4_K_M,5109,130,2026-09-03T09:48:45-03:00
+P09,local,qwen2.5:3b-instruct-q4_K_M,7390,234,2026-09-03T09:48:50-03:00
+P10,local,qwen2.5:3b-instruct-q4_K_M,6015,210,2026-09-03T09:48:57-03:00
+P11,local,qwen2.5:3b-instruct-q4_K_M,6234,195,2026-09-03T09:49:03-03:00
+P12,local,qwen2.5:3b-instruct-q4_K_M,10359,478,2026-09-03T09:49:09-03:00
+P13,local,qwen2.5:3b-instruct-q4_K_M,5015,150,2026-09-03T09:49:20-03:00
+P14,local,qwen2.5:3b-instruct-q4_K_M,4109,101,2026-09-03T09:49:25-03:00
+P15,local,qwen2.5:3b-instruct-q4_K_M,5250,154,2026-09-03T09:49:29-03:00
+P16,local,qwen2.5:3b-instruct-q4_K_M,5406,152,2026-09-03T09:49:34-03:00
+P17,local,qwen2.5:3b-instruct-q4_K_M,4672,146,2026-09-03T09:49:40-03:00
+P18,local,qwen2.5:3b-instruct-q4_K_M,7093,282,2026-09-03T09:49:44-03:00
+P19,local,qwen2.5:3b-instruct-q4_K_M,17546,748,2026-09-03T09:49:51-03:00
+P20,local,qwen2.5:3b-instruct-q4_K_M,8750,337,2026-09-03T09:50:09-03:00
+# p50=6124.5 ms | p95=11727.2 ms | definicao=interpolado

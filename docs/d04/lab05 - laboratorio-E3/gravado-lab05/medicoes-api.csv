@@ -1,0 +1,25 @@
+# maquina: Windows 10 Pro (build 19045), Intel Core i7-12700KF, 64 GB de RAM, Docker Engine 29.7.2 | modelo remoto: a maquina abaixo so mede; quem serve e a API do provedor
+# origem: api | medido em: 2026-09-03T09:52:17-03:00
+# protocolo: unidade=tokens | latencia inclui: so a chamada, validacao da entrada | percentis=interpolado | premissa=1 chamada por vez
+pergunta,origem,modelo,latencia_ms,tamanho_resposta,momento
+P01,api,gemini-3.5-flash-lite,1016,145,2026-09-03T09:50:48-03:00
+P02,api,gemini-3.5-flash-lite,875,105,2026-09-03T09:50:49-03:00
+P03,api,gemini-3.5-flash-lite,1046,229,2026-09-03T09:50:50-03:00
+P04,api,gemini-3.5-flash-lite,29765,211,2026-09-03T09:50:51-03:00
+P05,api,gemini-3.5-flash-lite,890,95,2026-09-03T09:51:20-03:00
+P06,api,gemini-3.5-flash-lite,2186,222,2026-09-03T09:51:21-03:00
+P07,api,gemini-3.5-flash-lite,718,125,2026-09-03T09:51:23-03:00
+P08,api,gemini-3.5-flash-lite,2000,108,2026-09-03T09:51:24-03:00
+P09,api,gemini-3.5-flash-lite,11875,325,2026-09-03T09:51:26-03:00
+P10,api,gemini-3.5-flash-lite,1000,194,2026-09-03T09:51:38-03:00
+P11,api,gemini-3.5-flash-lite,25438,143,2026-09-03T09:51:39-03:00
+P12,api,gemini-3.5-flash-lite,4515,331,2026-09-03T09:52:04-03:00
+P13,api,gemini-3.5-flash-lite,859,47,2026-09-03T09:52:09-03:00
+P14,api,gemini-3.5-flash-lite,875,97,2026-09-03T09:52:10-03:00
+P15,api,gemini-3.5-flash-lite,1047,199,2026-09-03T09:52:11-03:00
+P16,api,gemini-3.5-flash-lite,875,158,2026-09-03T09:52:12-03:00
+P17,api,gemini-3.5-flash-lite,984,170,2026-09-03T09:52:13-03:00
+P18,api,gemini-3.5-flash-lite,1030,266,2026-09-03T09:52:14-03:00
+P19,api,gemini-3.5-flash-lite,891,105,2026-09-03T09:52:15-03:00
+P20,api,gemini-3.5-flash-lite,1108,223,2026-09-03T09:52:16-03:00
+# p50=1023.0 ms | p95=25654.3 ms | definicao=interpolado

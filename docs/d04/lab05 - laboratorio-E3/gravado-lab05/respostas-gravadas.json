@@ -1,0 +1,246 @@
+{
+ "local": {
+  "Classifique a queixa a seguir como elogio, reclamação ou dúvida, respondendo em uma ou duas frases: «Troquei a embreagem semana passada e o pedal continua duro.»": {
+   "texto": "Esta queixa é classificada como uma reclamação, pois indica que o cliente está enfrentando um problema com o veículo (pedal duro) após trocar a embreagem.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 5110,
+   "momento": "2026-09-03T09:47:54-03:00"
+  },
+  "Resuma o problema do relato a seguir em uma ou duas frases: «O carro começou a tremer em estrada a partir de 90 km/h; abaixo disso, não sinto nada.»": {
+   "texto": "O carro apresenta oscilações a partir de uma velocidade de 90 km/h, enquanto operado à velocidades inferiores a essa medida não é sentido o problema.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 4936,
+   "momento": "2026-09-03T09:48:00-03:00"
+  },
+  "Dê uma prioridade de 1 a 5 (1 é atender agora) e justifique em uma frase: «Farol trincado depois de uma pedra na estrada; motor funcionando normalmente.»": {
+   "texto": "Na situação descrita, a mensagem mais precisa para mim seria uma atender em primeiro lugar. A justificativa é: problemas como um farol trincado têm a capacidade de perturbar o tráfego e a segurança viária, sendo um risco maior que um motor que está funcionando normalmente.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 7077,
+   "momento": "2026-09-03T09:48:04-03:00"
+  },
+  "Explique em uma ou duas frases, para um cliente leigo, o que é o sensor de fluxo de ar do motor.": {
+   "texto": "O sensor de fluxo de ar do motor é um componente crucial na linha de comando de um motor que mede a quantidade de ar misturado com combustível que entra para o motor. Este sensor aconselha a calibragem e funciona como parte importante da sua função de carregar corretamente o motor para garantir eficiência e confiabilidade.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 7922,
+   "momento": "2026-09-03T09:48:12-03:00"
+  },
+  "Redija um aviso de uma frase ao cliente, marcando a troca da correia dentada para terça-feira às 8h.": {
+   "texto": "Aqui está um padrão para o seu aviso:\n\nPrezado/a [Nome do Cliente],\n\nPeço-lhe que tenha conhecimento de que vamos realizar a troca da correia dentada. Esse trabalho será feito [Data]: Terça-feira às 8h.\n\nAgradecemos sua compreensão e esperamos que possamos realizar essa troca dentro do prazo.\n\nObrigado,\n\n[Você]\n[Seu Cargo]\nA [Seu Nome]\nA [Seu Endereço]\nTel [Seu Telefone]\nEmail [Seu Email]",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 11421,
+   "momento": "2026-09-03T09:48:19-03:00"
+  },
+  "Explique em uma ou duas frases o que um cliente leigo deve entender pela expressão «ar no freio».": {
+   "texto": "A expressão \"ar no freio\" se refere a um cenário em que, mesmo que um produto ou serviço esteja prestes a ser lançado, seu desenvolvimento é demorado ou não acontece conforme esperado, resultando em uma sensação de desaceleração ou lentidão do progresso. Isso pode ser entendido por um cliente leigo como um atraso ou retracement na disponibilização de um produto ou serviço.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 9156,
+   "momento": "2026-09-03T09:48:31-03:00"
+  },
+  "Responda em uma frase: com «ruído metálico ao frear e luz de freio acesa no painel», o cliente pode dirigir até a oficina amanhã?": {
+   "texto": "Não, o cliente não deve dirigir até a oficina amanhã, pois esses sinais indicam problemas de freio que podem ser perigosos.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 4640,
+   "momento": "2026-09-03T09:48:40-03:00"
+  },
+  "Resuma esta ordem de serviço em uma frase: troca de óleo, filtro de ar e rodízio de pneus aprovados; alinhamento recusado pelo cliente.": {
+   "texto": "Esta ordem de serviço inclui troca de óleo, filtro de ar e rodízio de pneus aprovado, mas foi recusado pelo cliente o alinhamento.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 5109,
+   "momento": "2026-09-03T09:48:45-03:00"
+  },
+  "Explique em uma ou duas frases por que o óleo escurece pouco depois da troca.": {
+   "texto": "O óleo escurece lentamente à medida que se oxida quando o oxigênio entra em contato com ele, e trocar o óleo elimina grande parte do oxigênio da válvula de escape, o que diminui os níveis de oxidação e a velocidade da coragem do óleo.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 7390,
+   "momento": "2026-09-03T09:48:50-03:00"
+  },
+  "Diga em uma frase qual dos dois serviços atende primeiro — a revisão de 40 mil km agendada ou o freio com ruído que chegou agora — e por quê.": {
+   "texto": "Por questão de urgência e segurança, atenderia o freio com ruído que chegou agora, pois questões de segurança veicular devem ser abordadas com maior prioridade para garantir a viabilização de uma viagem segura.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 6015,
+   "momento": "2026-09-03T09:48:57-03:00"
+  },
+  "Escreva em uma frase uma estimativa honesta de tempo para uma troca de embreagem, sem prometer prazo exato.": {
+   "texto": "Estimar uma troca precisa de embreagem exige variáveis, mas em geral, uma troca básica pode tomar entre 15 a 30 minutos, embora possa variar dependendo do veículo e do profissional de manutenção.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 6234,
+   "momento": "2026-09-03T09:49:03-03:00"
+  },
+  "Explique em uma ou duas frases o que é a luz de temperatura do motor e o que o cliente deve fazer quando ela acende.": {
+   "texto": "A \"luz de temperatura acende\" no motor de um carro geralmente indica que o sistema de controle do aquecimento (hoje muitas vezes integrado com o sistema de aquecimento do motor) está detectando que a temperatura interna do motor está muito próxima do ponto de operação recomendado. O cliente deve verificar se o motor está funcionando de acordo com as recomendações da manutenção e considerar uma revisão do sistema de aquecimento/microcontrolamento do motor se a luz persistir.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 10359,
+   "momento": "2026-09-03T09:49:09-03:00"
+  },
+  "Classifique este contato em uma frase como agendamento, orçamento ou emergência: «Preciso de um orçamento para a suspensão dianteira antes de sexta.»": {
+   "texto": "Esta frase se classifica como \"orçamento\". Ela está solicitando um orçamento especificamente para uma suspensão dianteira antes do fim da sexta-feira.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 5015,
+   "momento": "2026-09-03T09:49:20-03:00"
+  },
+  "Escreva, em uma frase, a pergunta que você faria ao cliente que disse apenas «o carro está estranho».": {
+   "texto": "Como você pode descrever, detalhadamente, o comportamento estranho do carro que você está observando?",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 4109,
+   "momento": "2026-09-03T09:49:25-03:00"
+  },
+  "Explique em uma ou duas frases por que pneus descalibrados aumentam o consumo de combustível.": {
+   "texto": "Pneus descalibrados não permitem um apoio de rodas adequado à tração do veículo, aumentando os resistências e o consumo desnecessariamente de combustível.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 5250,
+   "momento": "2026-09-03T09:49:29-03:00"
+  },
+  "Responda sim ou não e justifique em uma frase: a troca das velas de ignição entra na revisão de 10 mil km?": {
+   "texto": "Sim, a troca das velas de ignição geralmente entra na revisão de 10 mil km, pois muitos automóveis recomendam a troca anual ou por ciclo de combustível.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 5406,
+   "momento": "2026-09-03T09:49:34-03:00"
+  },
+  "Resuma em uma ou duas frases a situação deste cliente: «Terceira visita pelo mesmo barulho; as duas primeiras não resolveram.»": {
+   "texto": "Este cliente está relatando que é a terceira visita para um mesmo problema sonoro, já que as duas tentativas anteriores não resultaram em solução.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 4672,
+   "momento": "2026-09-03T09:49:40-03:00"
+  },
+  "Explique em uma ou duas frases a diferença entre revisão por quilometragem e revisão por tempo.": {
+   "texto": "Revisão por quilometragem consiste em avaliar o trabalho de um motorista com base no número de quilômetros transportados, enquanto a revisão por tempo baseia-se na quantidade de horas que a empresa paga pelo serviço motorista, independentemente do número de quilômetros percorridos.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 7093,
+   "momento": "2026-09-03T09:49:44-03:00"
+  },
+  "Redija um aviso de uma frase comunicando que a peça encomendada atrasou cinco dias.": {
+   "texto": "Prezado(a) cliente,\n\nPor meio de nossa equipe de entrega, gostaríamos de informá-lo que a peça solicitada foi atrasada por cinco dias.\n\nNos desculpamos pelo inconveniente causado e esperamos que essa demora não cause problemas neste momento.\n\nMantendo-nos em contato e esperamos que o item esteja em conformidade.\n\nAqui na [nome do fornecedor], estamos comprometidos com o prazo de entrega e agradecemos a sua paciência.\n\nAtenciosamente,\n\n[Fornecido/Seu nome]\n[Nome do Fornecedor]\n[Telefone do Fornecedor]\n[Email do Fornecedor]\n[Endereço do Fornecedor]\n\nPara qualquer dúvidas, encaminhe um email para [email do suporte] ou ligue para o nosso suporte pelo [fornecido/Seu número de telefone de contato].\n\nObrigado pela sua compreensão.\n\nPrezados(a)s,",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 17546,
+   "momento": "2026-09-03T09:49:51-03:00"
+  },
+  "Dê uma prioridade de 1 a 5 (1 é atender agora) e justifique em uma frase: «Cheiro de queimado depois de uma viagem longa; nenhuma luz de alerta acesa.»": {
+   "texto": "Prioridade 2: \n\nDescrito como \"Cheiro de queimado depois de uma viagem longa\", pode indicar um problema sério na viagem (talvez um engasco no motor). No entanto, o alerta não foi acionado, sugerindo que outro problema não tão crítico também pode estar presente. Portanto, preciso investigar melhor para avaliar a urgência dessa situação.",
+   "modelo": "qwen2.5:3b-instruct-q4_K_M",
+   "latencia_ms": 8750,
+   "momento": "2026-09-03T09:50:09-03:00"
+  }
+ },
+ "api": {
+  "Classifique a queixa a seguir como elogio, reclamação ou dúvida, respondendo em uma ou duas frases: «Troquei a embreagem semana passada e o pedal continua duro.»": {
+   "texto": "Trata-se de uma **reclamação**. O cliente expressa insatisfação com um serviço prestado (a troca da embreagem), pois o problema inicial persisti.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 1016,
+   "momento": "2026-09-03T09:50:48-03:00"
+  },
+  "Resuma o problema do relato a seguir em uma ou duas frases: «O carro começou a tremer em estrada a partir de 90 km/h; abaixo disso, não sinto nada.»": {
+   "texto": "O carro apresenta trepidação em estradas, mas apenas quando atinge ou ultrapassa a velocidade de 90 km/h.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 875,
+   "momento": "2026-09-03T09:50:49-03:00"
+  },
+  "Dê uma prioridade de 1 a 5 (1 é atender agora) e justifique em uma frase: «Farol trincado depois de uma pedra na estrada; motor funcionando normalmente.»": {
+   "texto": "**Prioridade: 4**\n\n**Justificativa:** Como o motor funciona normalmente e o veículo continua seguro para rodar, não é uma emergência mecânica, mas o reparo é necessário para evitar infiltração e multas por equipamento danificado.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 1046,
+   "momento": "2026-09-03T09:50:50-03:00"
+  },
+  "Explique em uma ou duas frases, para um cliente leigo, o que é o sensor de fluxo de ar do motor.": {
+   "texto": "O sensor de fluxo de ar é como o \"nariz\" do motor: ele mede a quantidade de ar que está entrando para garantir que a queima de combustível seja perfeita, economizando gasolina e mantendo o carro funcionando bem.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 29765,
+   "momento": "2026-09-03T09:50:51-03:00"
+  },
+  "Redija um aviso de uma frase ao cliente, marcando a troca da correia dentada para terça-feira às 8h.": {
+   "texto": "Lembrete: A troca da correia dentada do seu veículo está agendada para esta terça-feira, às 8h.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 890,
+   "momento": "2026-09-03T09:51:20-03:00"
+  },
+  "Explique em uma ou duas frases o que um cliente leigo deve entender pela expressão «ar no freio».": {
+   "texto": "Para um leigo, \"ar no freio\" significa que **há bolhas de ar na tubulação do fluido, o que faz com que o pedal fique \"murcho\" (fundo)** e o carro demore muito mais para parar, representando um **perigo grave de acidente**.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 2186,
+   "momento": "2026-09-03T09:51:21-03:00"
+  },
+  "Responda em uma frase: com «ruído metálico ao frear e luz de freio acesa no painel», o cliente pode dirigir até a oficina amanhã?": {
+   "texto": "**Não**, pois o ruído metálico indica desgaste extremo e falha potencial nos freios, tornando perigoso dirigir até a oficina.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 718,
+   "momento": "2026-09-03T09:51:23-03:00"
+  },
+  "Resuma esta ordem de serviço em uma frase: troca de óleo, filtro de ar e rodízio de pneus aprovados; alinhamento recusado pelo cliente.": {
+   "texto": "Troca de óleo, filtro de ar e rodízio de pneus foram aprovados, mas o alinhamento foi recusado pelo cliente.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 2000,
+   "momento": "2026-09-03T09:51:24-03:00"
+  },
+  "Explique em uma ou duas frases por que o óleo escurece pouco depois da troca.": {
+   "texto": "O óleo escurece pouco depois da troca porque ele **entra em contato com os resíduos e borras** que já estavam acumulados nas paredes internas do motor. Além disso, sua principal função é **limpar e suspender os subprodutos da combustão** (como fuligem), o que faz com que ele mude de cor rapidamente, sem perder sua eficácia.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 11875,
+   "momento": "2026-09-03T09:51:26-03:00"
+  },
+  "Diga em uma frase qual dos dois serviços atende primeiro — a revisão de 40 mil km agendada ou o freio com ruído que chegou agora — e por quê.": {
+   "texto": "O **freio com ruído** será atendido primeiro porque falhas mecânicas inesperadas representam um risco imediato à segurança, exigindo prioridade sobre serviços de manutenção preventiva agendados.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 1000,
+   "momento": "2026-09-03T09:51:38-03:00"
+  },
+  "Escreva em uma frase uma estimativa honesta de tempo para uma troca de embreagem, sem prometer prazo exato.": {
+   "texto": "Embora varie conforme o modelo do carro e a disponibilidade de peças, a troca de embreagem costuma levar entre um e três dias úteis na oficina.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 25438,
+   "momento": "2026-09-03T09:51:39-03:00"
+  },
+  "Explique em uma ou duas frases o que é a luz de temperatura do motor e o que o cliente deve fazer quando ela acende.": {
+   "texto": "A luz de temperatura do motor indica que o veículo está superaquecendo, o que pode causar danos graves se o motor continuar funcionando. O cliente deve **parar o carro imediatamente** em um local seguro, desligar o motor e aguardar o resfriamento antes de verificar o nível do líquido de arrefecimento ou chamar o socorro mecânico.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 4515,
+   "momento": "2026-09-03T09:52:04-03:00"
+  },
+  "Classifique este contato em uma frase como agendamento, orçamento ou emergência: «Preciso de um orçamento para a suspensão dianteira antes de sexta.»": {
+   "texto": "Este contato é classificado como **orçamento**.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 859,
+   "momento": "2026-09-03T09:52:09-03:00"
+  },
+  "Escreva, em uma frase, a pergunta que você faria ao cliente que disse apenas «o carro está estranho».": {
+   "texto": "«Poderia descrever exatamente o que você sente, ouve ou percebe de diferente ao dirigir o carro?»",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 875,
+   "momento": "2026-09-03T09:52:10-03:00"
+  },
+  "Explique em uma ou duas frases por que pneus descalibrados aumentam o consumo de combustível.": {
+   "texto": "Pneus descalibrados aumentam a área de contato com o solo e geram maior resistência ao rolagem. Para vencer essa força extra, o motor precisa fazer mais esforço, o que eleva o consumo de combustível.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 1047,
+   "momento": "2026-09-03T09:52:11-03:00"
+  },
+  "Responda sim ou não e justifique em uma frase: a troca das velas de ignição entra na revisão de 10 mil km?": {
+   "texto": "**Não**, pois a maioria dos fabricantes recomenda a troca das velas de ignição em quilometragens bem mais altas, geralmente entre 30 mil e 50 mil quilômetros.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 875,
+   "momento": "2026-09-03T09:52:12-03:00"
+  },
+  "Resuma em uma ou duas frases a situação deste cliente: «Terceira visita pelo mesmo barulho; as duas primeiras não resolveram.»": {
+   "texto": "O cliente está frustrado com a persistência de um ruído que não foi resolvido após duas intervenções anteriores, exigindo agora uma solução definitiva na terceira visita.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 984,
+   "momento": "2026-09-03T09:52:13-03:00"
+  },
+  "Explique em uma ou duas frases a diferença entre revisão por quilometragem e revisão por tempo.": {
+   "texto": "A **revisão por quilometragem** é baseada no desgaste das peças causado pelo uso e distância percorrida, enquanto a **revisão por tempo** é indicada para evitar a degradação de fluidos e componentes (como óleos e borrachas) que envelhecem mesmo com o veículo parado.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 1030,
+   "momento": "2026-09-03T09:52:14-03:00"
+  },
+  "Redija um aviso de uma frase comunicando que a peça encomendada atrasou cinco dias.": {
+   "texto": "Informamos que a entrega da peça encomendada sofreu um atraso de cinco dias em relação ao prazo previsto.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 891,
+   "momento": "2026-09-03T09:52:15-03:00"
+  },
+  "Dê uma prioridade de 1 a 5 (1 é atender agora) e justifique em uma frase: «Cheiro de queimado depois de uma viagem longa; nenhuma luz de alerta acesa.»": {
+   "texto": "**Prioridade: 2**\n\n**Justificativa:** O cheiro de queimado indica atrito excessivo ou superaquecimento iminente (como em freios ou embreagem), exigindo inspeção imediata para evitar falhas graves, mesmo sem luzes no painel.",
+   "modelo": "gemini-3.5-flash-lite",
+   "latencia_ms": 1108,
+   "momento": "2026-09-03T09:52:16-03:00"
+  }
+ }
+}

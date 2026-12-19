@@ -1,0 +1,21 @@
+Verificação do Laboratório 05 — local contra remoto, medido
+--------------------------------------------------------------
+
+[1/5] os dois conjuntos de vinte medições…
+  ✅ medicoes-local.csv: vinte medições
+  ✅ medicoes-api.csv: vinte medições
+
+[2/5] as origens, entre si e contra o que cada arquivo declara…
+  ✅ rota gravada nas duas medidas: os tempos vêm das gravações (gemini-3.5-flash-lite, qwen2.5:3b-instruct-q4_K_M) — a origem gravada carrega a latência da máquina que gravou, e não a da sua leitura
+
+[3/5] o protocolo (PROTOCOLO.md)…
+  ✅ quatro campos preenchidos (/Users/guilhermeschlickmann/Desktop/Projeto-AMS/PROTOCOLO.md)
+
+[4/5] os percentis, refeitos aqui com a definição declarada…
+  ✅ medicoes-local.csv: p50=6124.5 ms, p95=11727.2 ms — batem com a definição 'interpolado'
+  ✅ medicoes-api.csv: p50=1023.0 ms, p95=25654.3 ms — batem com a definição 'interpolado'
+
+[5/5] a premissa de concorrência…
+  ✅ declarada por escrito: 1 chamada por vez
+--------------------------------------------------------------
+✅ critério do slide 27 cumprido — cole esta saída na entrega
