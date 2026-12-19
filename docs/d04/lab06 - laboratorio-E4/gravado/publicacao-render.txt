@@ -1,0 +1,31 @@
+== publicacao pelo Render — 04/09/2026 ==
+servico: d4-api-de-referencia  (srv-dad44vlg1s2s73ev9mt0, equipe CEDAGI)
+URL: https://d4-api-de-referencia.onrender.com
+origem: repo publico marcoseduardopm/d4-api-de-referencia, branch main,
+        14 arquivos (Dockerfile, servidor.py, requirements.txt, api/, src/, README.md)
+plano: free (512 MB), regiao oregon, runtime docker
+configuracao: SOMENTE variaveis de ambiente do servico (nunca na imagem):
+        BANCO_URL -> ramo isolado do Neon (papel publicacao, banco projeto, zero tabelas)
+        OBJETOS_URL / OBJETOS_ACCESS_KEY / OBJETOS_SECRET_KEY -> veja ACHADO abaixo
+
+linha do tempo (UTC):
+04:00  envio dos 14 arquivos ao repositorio (1 commit por arquivo)
+04:01  servico criado pela API (POST /v1/services) -> 201, deploy de criacao
+04:02  primeiro deploy: update_failed — a API de referencia NAO BOORA sem o
+       servico de objetos configurado: KeyError: 'OBJETOS_URL' na subida
+       (garantir_estrutura roda no lifespan; reproduzido em container local
+       com o mesmo ambiente). As dependencias ausentes NAO "acusam" no
+       /health: banco e objetos derrubam o processo antes da rota existir.
+       (ACHADO — divergencia do §2.2; ver relatorio R04e)
+04:03  variaveis cadastradas pela API de env-vars do Render
+04:04  deploy final (dep-dad4adf10e5c73d8rk3g):
+       build_in_progress 15 s -> update_in_progress -> LIVE em 31 s
+04:06  /health responde de fora sem credencial: HTTP 200 em 2,31 s
+       /decidir responde a um caso do dominio: HTTP 200 em 0,59 s
+       corpo do /health: banco ok (o ramo isolado), objetos ok,
+       rastros: falhou (sem rota de rastros configurada — o estado
+       verdadeiro, a rota acusa em vez de esconder), pronto: false
+
+nenhum segredo dentro da imagem: os quatro valores entram pelas variaveis
+do servico (endpoint /env-vars do Render), o repositorio publico foi varrido
+por padroes de chave antes do envio (0 ocorrencias) e nao contem .env nenhum.

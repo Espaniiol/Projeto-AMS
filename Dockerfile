@@ -8,9 +8,10 @@ WORKDIR /app
 COPY --from=construcao /instalado /usr/local
 COPY src/ src/
 COPY api/ api/
+COPY servidor.py .
 COPY scripts/ scripts/
 COPY data/fixtures/ data/fixtures/
 COPY data/ao01/ data/ao01/
-ENV PYTHONPATH=/app/src
+ENV PYTHONPATH=/app/src PYTHONUNBUFFERED=1
 EXPOSE 8000
-CMD ["uvicorn", "ams.api:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["python", "servidor.py"]

@@ -1,0 +1,57 @@
+A prova do critério do slide 21 — a API alcançada de FORA, sem credencial
+nenhuma (a "aba anônima", provada por requisição). Feita em 04/09/2026 pelas DUAS
+rotas: primeiro o túnel, depois a publicação permanente. As duas seções abaixo
+são a mesma prova, por caminhos que não dependem um do outro.
+
+comando:  curl https://specifics-baking-cliff-pole.trycloudflare.com/health
+código:   HTTP 200 em 0,69 s
+corpo:    {"pronto":false,"detalhe":{"api":"ok","banco":"ok","objetos":"ok",
+          "automacao":"não configurada — fluxo em Python","rastros":"falhou"}}
+
+comando:  curl -X POST -H "content-type: application/json" \
+            -d '{"texto":"Troca de oleo da moto 4","prioridade":2}' \
+            https://specifics-baking-cliff-pole.trycloudflare.com/decidir
+código:   HTTP 200 em 0,17 s
+corpo:    {"decisao":{"decisao":"atender agora","fonte":"baseline (regra por prioridade)"}}
+
+Sem cabeçalho de autorização, sem sessão, de outra rede — o que a aba anônima
+prova, este comando prova com arquivo que qualquer um reconfere.
+
+Sobre o corpo do /health: a publicação é de referência, com a base vazia
+(nenhum dado de domínio, slide 24). O serviço roda com os serviços gerenciados
+do perfil da coordenação, por isso banco e objetos respondem "ok" — e
+"rastros: falhou" é o estado verdadeiro de uma publicação sem rota de rastros
+configurada, a mesma lição do laboratório 04: a rota de saúde acusa, não
+esconde.
+
+== ROTA 1 — RENDER, 04/09/2026 ==
+URL: https://d4-api-de-referencia.onrender.com (publicacao permanente da referencia)
+
+-- /health (sem credencial, de fora) --
+HTTP 200 em 2.313457s
+{"pronto":false,"detalhe":{"api":"ok","banco":"ok","objetos":"ok","automacao":"não configurada — fluxo em Python","rastros":"falhou"}}
+
+-- /decidir (POST, caso do dominio, sem credencial) --
+HTTP 200 em 0.589268s
+{"decisao":{"decisao":"atender agora","fonte":"baseline (regra por prioridade)"}}
+
+== correção da conferência — 04/09/2026, coordenação ==
+
+As gravações acima mostram "objetos":"ok" porque a publicação subiu ligada ao
+armazenamento do perfil da coordenação. Isso não podia ficar: eram chaves de
+escrita no armazenamento real do curso, cadastradas num serviço público, e
+estavam ali só porque a aplicação não subia sem elas.
+
+A causa foi corrigida na origem — a preparação da subida não derruba mais o
+processo — e as três chaves de objetos foram removidas do serviço. O corpo do
+/health passou a ser este, que é o estado verdadeiro de uma publicação de
+referência com base vazia:
+
+{"pronto":false,"detalhe":{"api":"ok","banco":"ok","objetos":"falhou",
+ "automacao":"não configurada — fluxo em Python","rastros":"falhou"}}
+
+HTTP 200 em 2,404 s, sem credencial, de fora.
+
+Duas dependências acusando e o serviço de pé é exatamente o que o laboratório
+04 ensina: a rota de saúde acusa o que ficou de fora, em vez de esconder — e,
+para acusar, ela precisa existir.

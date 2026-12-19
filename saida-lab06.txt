@@ -1,0 +1,24 @@
+Verificação do Laboratório 06 — a minha API no ar (a parte local do critério)
+projeto: .
+aviso de tempo: construir a imagem leva de dezenas de segundos a minutos.
+--------------------------------------------------------------
+
+[1/5] o .env a caminho do repositório…
+  ✅ o .gitignore exclui o .env, e o Git não está levando nenhum
+
+[2/5] as duas linhas do slide 19 no servidor.py…
+  ✅ endereço de qualquer origem + porta do ambiente com reserva
+
+[3/5] construindo a imagem de publicação (lab06-prova)…
+  ✅ a imagem constrói
+
+[4/5] subindo com PORT=8431 e consultando a rota de saúde…
+  ✅ /health respondeu de fora do container na porta 8431
+     (pronto=False — o banco pode estar longe ou ausente aqui; o que o teste prova é o serviço respondendo na porta que veio do ambiente)
+
+[5/5] subindo com PORT=8457 e consultando a rota de saúde…
+  ✅ /health respondeu de fora do container na porta 8457
+     (pronto=False — o banco pode estar longe ou ausente aqui; o que o teste prova é o serviço respondendo na porta que veio do ambiente)
+  ✅ as duas portas (8431, 8457) vieram do ambiente — nada fixado no código
+--------------------------------------------------------------
+✅ a parte local do critério está cumprida; a prova final é SUA: publique pelo roteiro escolhido e abra a rota de saúde numa aba anônima (slide 21)

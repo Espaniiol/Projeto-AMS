@@ -1,0 +1,14 @@
+== publicacao pelo tunel — 04/09/2026 ==
+URL: https://specifics-baking-cliff-pole.trycloudflare.com (morre com o comando)
+subido: cloudflared tunnel --url http://localhost:8000, sobre a API de referencia em container (a imagem de publicacao do lab-06)
+
+== /health (sem credencial, de fora da máquina) ==
+HTTP 200 em 0.692542s
+{"pronto":false,"detalhe":{"api":"ok","banco":"ok","objetos":"ok","automacao":"não configurada — fluxo em Python","rastros":"falhou"}}
+
+== /decidir (POST, caso do dominio, sem credencial) ==
+HTTP 200 em 0.168924s
+{"decisao":{"decisao":"atender agora","fonte":"baseline (regra por prioridade)"}}
+
+== túnel derrubado ==
+(após derrubar: HTTP 502 — a borda da Cloudflare ainda conhece o nome, mas o túnel não tem mais para onde entregar; o endereço morre com o comando, como o roteiro diz)

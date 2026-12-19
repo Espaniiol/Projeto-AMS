@@ -20,3 +20,6 @@
 # API do Laboratório 04
 !api/
 !api/**
+
+# Entrada de publicação do Lab06
+!servidor.py

@@ -35,6 +35,7 @@ services:
     build:
       context: ..
       dockerfile: Dockerfile
+    command: ["uvicorn", "ams.api:app", "--host", "0.0.0.0", "--port", "8000"]
     environment:
       BANCO_URL: postgresql://postgres:${POSTGRES_PASSWORD}@banco:5432/projeto
       OBJETOS_URL: http://objetos:9000

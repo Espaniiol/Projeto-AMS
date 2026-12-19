@@ -6,6 +6,7 @@ services:
     build:
       context: ..
       dockerfile: Dockerfile
+    command: ["uvicorn", "ams.api:app", "--host", "0.0.0.0", "--port", "8000"]
     environment:
       BANCO_URL: ${BANCO_URL:?preencha BANCO_URL em infra/.env}
       OBJETOS_URL: ${OBJETOS_URL:?preencha OBJETOS_URL em infra/.env}

@@ -1,0 +1,50 @@
+== o despertar, medido — 04/09/2026 ==
+serviço: d4-api-de-referencia (plano gratuito)
+
+Três janelas de silêncio foram medidas, e só a terceira encontrou o serviço
+dormindo. As três ficam aqui porque juntas dizem mais do que qualquer uma
+sozinha.
+
+-- janela 1: 17 minutos de silêncio (01:15 a 01:32) --
+primeira chamada:  HTTP 200 em 3,160 s
+segunda chamada:   HTTP 200 em 2,088 s
+
+-- janela 2: 25 minutos de silêncio (01:33 a 01:58) --
+primeira chamada:  HTTP 200 em 3,373 s
+segunda chamada:   HTTP 200 em 2,205 s
+
+-- janela 3: cerca de 11 horas de silêncio (02:01 a 13:22) --
+primeira chamada:  HTTP 200 em 23,753 s   <-- o despertar
+segunda chamada:   HTTP 200 em 2,297 s
+
+corpo da resposta, igual nas três janelas (o `objetos: ok` é anterior à
+correção descrita no fim do `acesso-externo.txt`; hoje ele acusa `falhou`, e
+isso não muda nenhum dos tempos acima):
+{"pronto":false,"detalhe":{"api":"ok","banco":"ok","objetos":"ok",
+ "automacao":"não configurada — fluxo em Python","rastros":"falhou"}}
+
+== o que isso quer dizer ==
+
+A hibernação existe e custa caro: 23,8 s contra 2,3 s — dez vezes mais.
+
+O que NÃO se confirmou foi o corte de 15 minutos como relógio de confiança:
+com 17 e com 25 minutos de silêncio o serviço continuou acordado. Duas
+explicações cabem, e esta medição não separou uma da outra — o provedor pode
+não derrubar no minuto exato, e um endereço público recebe visita de
+varredura automática, que reinicia a contagem sem que ninguém do curso tenha
+chamado nada.
+
+Para a aula, as duas leituras levam ao mesmo lugar, e por isso a advertência
+do roteiro 1 fica de pé sem mudar uma palavra: não se pode contar com o
+serviço estar acordado, e a primeira chamada do dia é a cara. Não abra a
+demonstração com ela — chame uma vez antes de começar a falar.
+
+A faixa do roteiro ("30 a 60 s") é da documentação do provedor; o medido aqui
+foi 23,8 s, na mesma ordem de grandeza e um pouco melhor. Uma medição não
+derruba uma faixa, então a faixa fica: esta linha registra o que se observou
+nesta conta, nesta data.
+
+== procedência ==
+janelas 1 e 2: medidas em 04/09/2026, de madrugada.
+janela 3: medida em 04/09/2026 às 13:22 — a janela que faltava, e a única que
+pegou o serviço dormindo.
